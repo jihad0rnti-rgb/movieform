@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actors & Movies Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>🎬 Movie & Actors Form</h2>
+    <form id="mainForm">
+      <!-- Title + Year -->
+      <div class="form-group">
+        <label>Movie Title</label>
+        <input type="text" id="titleInput" placeholder="Enter movie title" required />
+      </div>
+      <div class="form-group">
+        <label>Release Year</label>
+        <input type="number" id="yearInput" min="1879" max="2100" placeholder="e.g. 1999" required />
+      </div>
+
+      <!-- Actors -->
+      <div class="form-section">
+        <label>Add Actors</label>
+        <div class="input-row">
+          <input type="text" id="actorInput" placeholder="Enter actor name" />
+          <button type="button" id="addActorBtn">+ Add</button>
+        </div>
+        <div id="actorsList" class="chips-box"></div>
+      </div>
+
+      <!-- Movies -->
+      <div class="form-section">
+        <label>Add Movies</label>
+        <div class="input-row">
+          <input type="text" id="movieInput" placeholder="Enter movie name" />
+          <button type="button" id="addMovieBtn">+ Add</button>
+        </div>
+        <div id="moviesList" class="chips-box"></div>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="submit-btn">✅ Submit</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
